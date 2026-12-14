@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "msgbalta",
+  "version": "${version}",
+  "name": "Msg Balta",
+  "description": "Kalkan tutana vurunca otomatik balta alir.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.msgmod.MsgMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
